@@ -1,7 +1,6 @@
-from core import read, metrics, VERT, ROOT, submit
-from prices import clean, spans
+from core import read, ROOT
+from prices import spans
 from collections import defaultdict
-import json, random
 import numpy as np
 
 OUT = ROOT / "experiments"
@@ -25,7 +24,8 @@ def blended(name):
         axis=0,
     )
     cpu = proba @ [0.2, 0.2, 0.6]
-    gpu = a[: len(cpu)] if name == "val" else a[-len(cpu) :]
+    start = 0 if name == "val" else len(a) - len(cpu)
+    gpu = a[start : start + len(cpu)]
     assert len(a) == len(np.load(OUT / "val.npy")) + len(np.load(OUT / "test.npy"))
     assert np.isfinite(gpu).all()
     g = defaultdict(dict)

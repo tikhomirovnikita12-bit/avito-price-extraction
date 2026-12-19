@@ -12,3 +12,6 @@ __pycache__/
 experiments/kaggle/dataset/
 catboost_info/
 *.log
+
+.ipynb_checkpoints/
+*.preview.png

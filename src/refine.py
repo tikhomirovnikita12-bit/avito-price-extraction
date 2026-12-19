@@ -1,6 +1,7 @@
 import json
 from final import restore
-from blend import automatic, OUT, VERT
+from blend import automatic, OUT
+from core import VERT
 from policy import select
 from signals import revise
 
