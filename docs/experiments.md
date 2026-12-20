@@ -1,6 +1,6 @@
 # Что изменило качество
 
-[Главная](../README.md) · [Ноутбук с расчётами](../notebooks/analysis.ipynb) · [Обучение](training.md)
+[Главная](../README.md) · [Ноутбук с расчётами](analysis.ipynb) · [Обучение](training.md)
 
 ## Данные и выбор метрики
 

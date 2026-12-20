@@ -1,6 +1,6 @@
 # Модели и воспроизводимость
 
-[Главная](../README.md) · [Эксперименты](experiments.md) · [Ноутбук](../notebooks/analysis.ipynb)
+[Главная](../README.md) · [Эксперименты](experiments.md) · [Ноутбук](analysis.ipynb)
 
 ## Что делает быстрый запуск
 
@@ -49,11 +49,11 @@ python run.py --new-scores
 
 ## Повторение анализа
 
-Для [ноутбука](../notebooks/analysis.ipynb) установите дополнительные зависимости в окружении Python 3.13 и запустите Jupyter из корня репозитория.
+Для [ноутбука](analysis.ipynb) установите дополнительные зависимости в окружении Python 3.13 и запустите Jupyter из корня репозитория.
 
 ```bash
 python -m pip install -r requirements-analysis.txt
-python -m jupyter lab notebooks/analysis.ipynb
+python -m jupyter lab docs/analysis.ipynb
 ```
 
 При выполнении всех ячеек заново строятся графики в docs и рассчитываются агрегированные показатели. Для запуска этого ноутбука обучение и GPU не нужны.
