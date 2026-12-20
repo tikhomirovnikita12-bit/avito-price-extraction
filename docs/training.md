@@ -12,7 +12,7 @@
 | `experiments/kaggle/results/tiny_*.npy` | Вероятности ruBERT для 4 эпох и 7 989 кандидатов в порядке val, test |
 | `blind.json`, `second.json`, `challenge.json`, `service_order.json` в experiments | Порядок строк, отобранных для дополнительных проверок |
 | `votes_*`, `second_*`, `judge_*`, `arbitrator.json` в experiments | Ответы языковых моделей для рассмотренных случаев |
-| [review.json](../review.json) | 17 итоговых изменений поверх базового ответа |
+| [review.json](../review.json) | 21 итоговое изменение поверх базового ответа |
 | [checksums.json](../checksums.json) | SHA-256 входных и выходных файлов. Ключ `answer.csv` обозначает первую версию, `final` — итоговую |
 
 ### Оценка кандидата
